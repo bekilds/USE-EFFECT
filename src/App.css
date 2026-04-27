@@ -1,0 +1,71 @@
+:root {
+  --amarelo-pastel: #FFF7AD;   /* Creme */
+  --salmao-claro: #FFB3AE;     /* Pêssego */
+  --rosa-choque: #FF49C1;      /* Magenta */
+  --ameixa-escuro: #6A1452;    /* Vinho */
+  --berinjela-dark: #44113E;   /* Roxo escuro */
+}
+
+/* 🌐 FUNDO + CENTRALIZAÇÃO TOTAL */
+body {
+  margin: 0;
+  background: var(--berinjela-dark);
+  color: var(--amarelo-pastel);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 📦 CONTAINER PRINCIPAL */
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* 🧩 CARD PADRÃO */
+.card {
+  background: var(--ameixa-escuro);
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+
+/* 🔘 BOTÃO */
+button {
+  background: var(--rosa-choque);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--amarelo-pastel);
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--salmao-claro);
+  color: var(--berinjela-dark);
+}
+
+/* ⌨️ INPUT */
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 90%;
+  margin-top: 10px;
+  outline: none;
+}
+
+/* 🔢 VALOR DO CONTADOR */
+.valor {
+  font-size: 40px;
+  color: var(--rosa-choque);
+  margin: 10px 0;
+}
